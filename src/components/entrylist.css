@@ -1,0 +1,223 @@
+/* ===== Global Styling ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+div {
+  transition: all 0.3s ease;
+}
+
+/* ===== Buttons ===== */
+button {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Specific color buttons */
+button[style*="backgroundColor: #007bff"] {
+  background-color: #007bff !important;
+}
+
+button[style*="backgroundColor: #6c757d"] {
+  background-color: #6c757d !important;
+}
+
+button[style*="backgroundColor: #28a745"] {
+  background-color: #28a745 !important;
+}
+
+button[style*="backgroundColor: #dc3545"] {
+  background-color: #dc3545 !important;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+  background: #007bff;
+  color: white;
+}
+
+thead th {
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 8px;
+  font-size: 0.95rem;
+}
+
+tbody td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #eaeaea;
+  vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+tbody tr:hover {
+  background-color: #eef4ff;
+}
+
+/* ===== Inputs ===== */
+input,
+select {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+}
+
+/* ===== Total Row ===== */
+tbody tr[style*="backgroundColor: #e6f7ff"] {
+  background-color: #d6f0ff !important;
+  font-weight: bold;
+  color: #004085;
+}
+
+/* ===== Empty Message ===== */
+p {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* ===== Dropdowns ===== */
+select {
+  margin-right: 10px;
+}
+
+/* ===== Slip Downloader Section ===== */
+.slip-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  max-width: 420px;
+  margin: 40px auto;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.slip-container:hover {
+  transform: translateY(-3px);
+}
+
+.slip-container h2 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-right: 10px;
+  color: #444;
+}
+
+.input-group select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #f7f7f7;
+  transition: border 0.2s;
+}
+
+.input-group select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.slip-container button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.slip-container button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Responsive (Mobile Friendly) ===== */
+@media (max-width: 768px) {
+  table {
+    font-size: 0.85rem;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody td {
+    display: block;
+    text-align: right;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  tbody td::before {
+    content: attr(data-label);
+    float: left;
+    font-weight: bold;
+    color: #007bff;
+  }
+
+  tbody tr {
+    margin-bottom: 1rem;
+    display: block;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .slip-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}

@@ -1,0 +1,185 @@
+/* Reset & Typography */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 1rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+  font-size: 1rem;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 123, 255, 0.4);
+}
+
+button:hover:not(:disabled) {
+  background: #0056b3;
+  box-shadow: 0 4px 12px rgba(0, 86, 179, 0.6);
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+thead {
+  background: #16a085;
+  color: #fff;
+}
+
+thead th {
+  padding: 14px 12px;
+  font-weight: 700;
+  text-align: left;
+  user-select: none;
+  letter-spacing: 0.03em;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #e6f7ff;
+  transition: background-color 0.3s ease;
+}
+
+tbody td {
+  padding: 12px 12px;
+  vertical-align: middle;
+}
+
+tbody td input[type="text"],
+tbody td input[type="number"] {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 1rem;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+tbody td input[type="number"]::-webkit-inner-spin-button,
+tbody td input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Inputs focus */
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  tbody tr {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 1.25rem;
+    padding: 12px;
+  }
+
+  tbody td {
+    padding: 8px 12px 8px 48%;
+    position: relative;
+    text-align: right;
+    font-size: 0.95rem;
+  }
+
+  tbody td::before {
+    content: attr(data-label);
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    width: 44%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #555;
+    transform: translateY(-50%);
+    text-align: left;
+    pointer-events: none;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+  }
+}
+
+/* Accessibility: assign data-label dynamically */
+/* This requires that your HTML <td> elements include the data-label attribute matching the column name */
+
+/* Message when no entries */
+p {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  user-select: none;
+}

@@ -1,0 +1,191 @@
+/* src/pages/Home.css */
+
+.home-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.home-header h1 {
+  font-size: 2.5rem;
+  color: #0f4c75;
+  margin-bottom: 0.5rem;
+}
+
+.home-header p {
+  font-size: 1.1rem;
+  color: #3282b8;
+}
+
+.input-section {
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.search-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.user-search-input {
+  padding: 10px 16px;
+  width: 60%;
+  max-width: 400px;
+  font-size: 1rem;
+  border-radius: 50px;
+  border: 2px solid #3282b8;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.user-search-input:focus {
+  border-color: #0f4c75;
+  box-shadow: 0 0 8px rgba(50, 130, 184, 0.4);
+}
+
+.users-section h2 {
+  color: #0f4c75;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.user-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding: 0;
+  list-style: none;
+}
+
+.user-item {
+  background: #ffffff;
+  flex: 1 1 280px;
+  max-width: 300px;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.user-link {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #3282b8;
+  text-decoration: none;
+}
+
+.user-link:hover {
+  text-decoration: underline;
+}
+
+.user-delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.user-delete-btn:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+.meal-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.meal-btn {
+  padding: 10px 16px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meal-btn span {
+  margin-left: 8px;
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+.meal-btn.breakfast {
+  background: linear-gradient(90deg, #f6d365, #fda085);
+}
+
+.meal-btn.breakfast:hover {
+  background: linear-gradient(90deg, #fda085, #f6d365);
+}
+
+.meal-btn.lunch {
+  background: linear-gradient(90deg, #43cea2, #185a9d);
+}
+
+.meal-btn.lunch:hover {
+  background: linear-gradient(90deg, #185a9d, #43cea2);
+}
+
+.meal-btn.dinner {
+  background: linear-gradient(90deg, #833ab4, #fd1d1d);
+}
+
+.meal-btn.dinner:hover {
+  background: linear-gradient(90deg, #fd1d1d, #833ab4);
+}
+
+.no-users {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 600px) {
+  .meal-buttons {
+    flex-direction: column;
+  }
+
+  .user-search-input {
+    width: 90%;
+  }
+
+  .user-item {
+    max-width: 100%;
+  }
+}
